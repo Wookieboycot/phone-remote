@@ -4,9 +4,18 @@ Your phone becomes a remote for your PC while you play: volumes for each app, a 
 
 ## Download
 
-**[Get the newest version](https://github.com/Wookieboycot/phone-remote/releases/latest)** and pick the file named PhoneRemote and its version number. The "Source code" files that GitHub adds there only hold this guide.
+**[Download Phone Remote 1.7.0](https://github.com/Wookieboycot/phone-remote/raw/main/PhoneRemote-1.7.0.zip)** (5 MB, for Windows 11)
 
-Before a version is put here, it's scanned for viruses, the parts it's made of are checked against the Go project's list of known security holes, and the download is searched for keys and personal details. Each version's page says what was found.
+New in this version: Phone Remote gets its updates from this page, and tells you on your phone when there is one. It never installs one by itself. If you have 1.6.0, put the zip in the PC's Downloads folder without unpacking it, then choose **Look for an update** in Settings on your phone.
+
+Security checks of this file, 26 December 2026:
+
+- **Viruses:** none found (ClamAV, virus list of 24 December 2026).
+- **Known security holes:** none found in the program or the parts it's made of (govulncheck, Go vulnerability database of 16 December 2026).
+- **Keys, passwords and personal details:** none found in the download.
+- **Mistakes in the code:** gosec and staticcheck found nothing that can be misused.
+
+SHA-256: `3f26d37e38faf30de5994c508c58019f10ba70762fc6205b75b4d90f7523b814`
 
 ## Set it up
 
@@ -88,7 +97,7 @@ Only phones you paired can control the PC, and only from your home network. To r
 
 ## Update or remove it
 
-To update, open Settings on your phone, choose **Look for an update**, then **Update**. The page your PC opens for pairing has the same button. Phone Remote downloads the new version from [its download page](https://github.com/Wookieboycot/phone-remote/releases/latest), makes a backup beside its own folder, and is back in a moment. Your settings, sounds and paired phones stay. Older zips and backups go to the Recycle Bin, except the last one. It only accepts versions signed by the person who makes Phone Remote.
+To update, open Settings on your phone, choose **Look for an update**, then **Update**. The page your PC opens for pairing has the same button. Phone Remote downloads the new version from [its page on GitHub](https://github.com/Wookieboycot/phone-remote), makes a backup beside its own folder, and is back in a moment. Your settings, sounds and paired phones stay. Older zips and backups go to the Recycle Bin, except the last one. It only accepts versions signed by the person who makes Phone Remote.
 
 It also looks at that page once a day, and tells you on your phone when there is a new version. It never installs one by itself. Without internet you can put the new zip in the PC's Downloads folder instead, and leave it zipped.
 
